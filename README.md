@@ -1,4 +1,4 @@
-# 🪴 Programa de Formação em Ecologia Quantitativa Serrapilheira 2026 - Curso de Inverno: Mapeando Gramíneas Invasoras :_alien
+# 🪴 Programa de Formação em Ecologia Quantitativa Serrapilheira 2026 - Curso de Inverno: Mapeando Gramíneas Invasoras 👽
 Geral: este repositorio contem dados gerados no curso de campo, ministrado do dia tal a tal, referente ao projeto que tinha como objetivo BOTAR OBJETIVOS
 LISTAR PARTES
 ##  _Parte 1:_ Mapear a presença de Braquiária na região de Santana (PNCV) através de sensoriamento remoto por drone multiespectral e modelo de classificação supervisionada
