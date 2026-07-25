@@ -1,0 +1,23 @@
+Programa de Forma��o em Ecologia Quantitativa - 2026;;;
+Instituto Serrapilheira;;;
+Mapeamento de Gram�neas Invasoras;;;
+Respons�veis: Enzo Luciano, Guilherme Couto, Lu�za Coelho, Natale Dias, Paulo Bernardino;;;
+;;;
+Vari�vel;Descri��o;Unidade;Tipo
+parcela;C�digo identificador da tabela;-;Texto
+gord;Cobertura por capim-gordura (Melinis minutiflora);%;Num�rico
+solo;Cobertura por solo exposto;%;Num�rico
+nativo;Cobertura por capim nativo;%;Num�rico
+outro;Outros componentes (cupinzeiros, �rvores, troncos ca�dos e afins);%;Num�rico
+dossel;�rea de solo coberta pelo capim;%;Num�rico
+luz;Incid�ncia de luz no solo;%;Num�rico
+n_lenhosas;N�mero de �rvores lenhosas dentro da parcela;Unidade;Num�rico
+cupim;Quantidade de chamin�s dentro da parcela;Unidade;Num�rico
+dap_med;M�dia do di�metro � altura do peito dentro da parcela estimado � partir da circunfer�ncia;Cent�metros;Num�rico
+area_basal;M�dia da �rea ocupada por �rvores dentro da parcela;Cent�metros;Num�rico
+sum_dap;Somat�rio do di�metro � altura do peito dentro da parcela;Cent�metros;Num�rico
+sum_ab;Somat�rio da �rea ocupada por �rvores dentro da parcela;Cent�metros;Num�rico
+umidade;Umidade no solo estimado � partir da massa fresca e massa seca ap�s secagem;%;Num�rico
+perc_casc;Percentual de cascalho;%;Num�rico
+perc_areia;Percentual de areia;%;Num�rico
+perc_fino;Percentual de material fino (argila);%;Num�rico
