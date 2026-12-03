@@ -16,7 +16,9 @@ As imagens obtidas foram processadas em ambiente SIG para geração do mosaico m
 ### Classificação supervisionada
 Os pontos amostrais foram divididos em conjuntos independentes de treinamento e validação. Para cada ponto foram extraídos os valores das bandas espectrais, índices e métricas de textura. A classificação supervisionada foi realizada utilizando o algoritmo Random Forest, implementado pelo pacote caret, com 250 árvores de decisão. O modelo treinado foi aplicado a todo o mosaico multiespectral para gerar o mapa temático das classes de cobertura. O desempenho da classificação foi avaliado utilizando o conjunto independente de validação por meio de matriz de confusão e estimativas de acurácia global.
 
-LISTAR ARQUIVOS REFERENTES A PARTE 1
+ARQUIVOS REFERENTES À PARTE 1:
+* data/Part_1/Shapefile_Santana <- Imagem processada da area de estudo 
+* code/Part_1/rf_classification.R <- Modelo de Classificação
 ## _Parte 2:_ Mapear o grau de cobertura de Capim-gordura na RPPN Miraflores através de sensoriamento remoto por drone multiespectral e modelo de classificação supervisionada
 METOLOGIA PARTE 2
 LISTAR ARQUIVOS REFERENTES A PARTE 2
