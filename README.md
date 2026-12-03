@@ -19,6 +19,8 @@ Os pontos amostrais foram divididos em conjuntos independentes de treinamento e 
 ARQUIVOS REFERENTES À PARTE 1:
 * data/Part_1/Shapefile_Santana <- Imagem processada da area de estudo 
 * code/Part_1/rf_classification.R <- Modelo de Classificação
+* images/Part_1/modelo_v4.tif <- Output do modelo em forma .tif
+* images/Part_1/Santana_classificação.png <- Output do modelo em forma de .png
 ## _Parte 2:_ Mapear o grau de cobertura de Capim-gordura na RPPN Miraflores através de sensoriamento remoto por drone multiespectral e modelo de classificação supervisionada
 METOLOGIA PARTE 2
 LISTAR ARQUIVOS REFERENTES A PARTE 2
