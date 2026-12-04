@@ -43,8 +43,8 @@ BASE_DIR = Path(".")
 ORTHO_DIR = BASE_DIR / "prc" / "orthomosaic"
 DEM_DIR = BASE_DIR / "prc" / "dem"
 SHP_PATH = BASE_DIR / "shp" / "P1-50.shp"
-DATASET_PATH = BASE_DIR / "features_output" / "dataset_modelagem_curado.csv"
-OUTPUT_DIR = BASE_DIR / "debug_parcelas_output"
+DATASET_PATH = BASE_DIR / "extracao_features_output" / "dataset_modelagem_curado.csv"
+OUTPUT_DIR = BASE_DIR / "parcelas_output" / "visual_bandas_indices"
 
 CRS_METRICO = "EPSG:31983" 
 RES_ORTHO_M = 0.03          # 3.0 cm/pixel nativo
@@ -81,7 +81,7 @@ def setup_environment():
         format="[%(asctime)s][%(levelname)s] %(message)s",
         handlers=[
             logging.StreamHandler(sys.stdout),
-            logging.FileHandler(OUTPUT_DIR / "execucao_debug_parcelas.log", mode="w", encoding="utf-8")
+            logging.FileHandler(OUTPUT_DIR / "execucao_debug_parcelas_bandas_indices.log", mode="w", encoding="utf-8")
         ]
     )
     logging.info("Diretório de saída inicializado em: %s", OUTPUT_DIR.resolve())
@@ -231,9 +231,6 @@ def gerar_rgb(b1, b2, b3, mask_parcela):
 # 5. GERADOR DO PAINEL
 # =============================================================================
 def plotar_painel_debug_parcela(id_parcela, num_voo, gdf_parc):
-    """
-    Extrai e renderiza o painel de 12 subplots para a parcela indicada.
-    """
     config = MAPEAMENTO_VOOS[num_voo]
     ortho_path = ORTHO_DIR / config["ortho"]
     
@@ -389,7 +386,7 @@ def plotar_painel_debug_parcela(id_parcela, num_voo, gdf_parc):
         weight="bold", y=0.99
     )
     
-    out_file = OUTPUT_DIR / f"debug_parcela_P{id_parcela}_{config['nome'].lower().replace(' ', '_')}.png"
+    out_file = OUTPUT_DIR / f"parcela_P{id_parcela}_{config['nome'].lower().replace(' ', '_')}_bandas_indices.png"
     fig.savefig(out_file, bbox_inches="tight", facecolor="white")
     plt.close(fig)
     logging.info("Painel salvo com sucesso: %s", out_file.name)
@@ -400,10 +397,9 @@ def plotar_painel_debug_parcela(id_parcela, num_voo, gdf_parc):
 # =============================================================================
 def main():
     parser = argparse.ArgumentParser(description="Painel de Debug Espectral por Pixel das Parcelas (12 Subplots)")
-    parser.add_argument("--parcelas", type=int, nargs="+", default=None,
-                        help="Lista explícita de IDs de parcelas para plotar (ex: --parcelas 8 10 28). Se omitido, usa a seleção padrão de 1 por voo.")
-    parser.add_argument("--voo", type=int, choices=[1, 2, 3, 4, 5, 6], default=None,
-                        help="Gera o debug apenas para a parcela representativa do voo indicado (1 a 6).")
+    parser.add_argument("--parcelas", type=int, nargs="+", default=None, help="Lista explícita de IDs de parcelas para plotar (ex: --parcelas 8 10 28). Se omitido, usa a seleção padrão de 1 por voo.")
+    parser.add_argument("--voo", type=int, choices=[1, 2, 3, 4, 5, 6], default=None, help="Gera o debug apenas para a parcela representativa do voo indicado (1 a 6).")
+    parser.add_argument("--todas_parcelas", action="store_true", help="Gera o debug para todas as parcelas.")
     args = parser.parse_args()
     
     print("""
@@ -416,28 +412,32 @@ def main():
     gdf_parc = carregar_shapefile(SHP_PATH, crs_target=CRS_METRICO)
     logging.info("Shapefile de parcelas carregado com %d feições.", len(gdf_parc))
     
-    # Determina quais parcelas e voos executar
-    if args.parcelas is not None:
-        parcelas_para_rodar = []
-        for p_id in args.parcelas:
-            # Identifica o voo a partir do número da parcela
-            voo_pertence = None
-            for v_n, conf in MAPEAMENTO_VOOS.items():
-                if p_id in conf["range"]:
-                    voo_pertence = v_n
-                    break
-            if voo_pertence is not None:
-                parcelas_para_rodar.append((p_id, voo_pertence))
-            else:
-                logging.warning("Voo da parcela P%d não identificado!", p_id)
-    elif args.voo is not None:
-        p_id = PARCELAS_GRADIENTE_PADRAO[args.voo]
-        parcelas_para_rodar = [(p_id, args.voo)]
+    if args.todas_parcelas:
+        parcelas_para_rodar = [(int(row["id_parcela"]), v_n) for v_n, conf in MAPEAMENTO_VOOS.items() for idx, row in gdf_parc.iterrows() if int(row["id_parcela"]) in conf["range"]]
     else:
-        # Padrão: 1 parcela por voo cobrindo o gradiente ecológico
-        parcelas_para_rodar = [(p_id, v_n) for v_n, p_id in PARCELAS_GRADIENTE_PADRAO.items()]
-        
-    logging.info("Parcelas selecionadas para debug: %s", parcelas_para_rodar)
+        # Determina quais parcelas e voos executar
+        if args.parcelas is not None:
+            parcelas_para_rodar = []
+            for p_id in args.parcelas:
+                # Identifica o voo a partir do número da parcela
+                voo_pertence = None
+                for v_n, conf in MAPEAMENTO_VOOS.items():
+                    if p_id in conf["range"]:
+                        voo_pertence = v_n
+                        break
+                if voo_pertence is not None:
+                    parcelas_para_rodar.append((p_id, voo_pertence))
+                else:
+                    logging.warning("Voo da parcela P%d não identificado!", p_id)
+        elif args.voo is not None:
+            p_id = PARCELAS_GRADIENTE_PADRAO[args.voo]
+            parcelas_para_rodar = [(p_id, args.voo)]
+        else:
+            # Padrão: 1 parcela por voo cobrindo o gradiente ecológico
+            parcelas_para_rodar = [(p_id, v_n) for v_n, p_id in PARCELAS_GRADIENTE_PADRAO.items()]
+    
+    logging.info("Total de parcelas selecionadas: %d", len(parcelas_para_rodar))
+    logging.info("Parcelas selecionadas: %s", parcelas_para_rodar)
     
     for id_p, v_num in parcelas_para_rodar:
         plotar_painel_debug_parcela(id_p, v_num, gdf_parc)

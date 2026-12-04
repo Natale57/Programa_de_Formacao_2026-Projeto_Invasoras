@@ -43,7 +43,7 @@ BASE_DIR = Path(".")
 ORTHO_DIR = BASE_DIR / "prc" / "orthomosaic"
 DEM_DIR = BASE_DIR / "prc" / "dem"
 SHP_PATH = BASE_DIR / "shp" / "P1-50.shp"
-OUTPUT_DIR = BASE_DIR / "features_output"
+OUTPUT_DIR = BASE_DIR / "extracao_features_output"
 FIGURES_DIR = OUTPUT_DIR / "figuras"
 
 CRS_METRICO = "EPSG:31983"  
@@ -542,7 +542,7 @@ def gerar_relatorios_e_matriz_top(df_valid, df_cert, gdf_inconsistentes):
         "Pearson_r": [round(float(corrs[f]), 4) for f in abs_corrs.sort_values(ascending=False).index],
         "Abs_r": [round(float(abs_corrs[f]), 4) for f in abs_corrs.sort_values(ascending=False).index],
         "Direcao": ["Positiva (+)" if corrs[f] >= 0 else "Negativa (-)" for f in abs_corrs.sort_values(ascending=False).index],
-        "Eixo_Biofisico": [classificar_eixo_biofisico(f) for f in abs_corrs.sort_values(ascending=False).index]
+        #"Eixo_Biofisico": [classificar_eixo_biofisico(f) for f in abs_corrs.sort_values(ascending=False).index]
     })
     
     ranking_csv_path = OUTPUT_DIR / "ranking_correlacoes_todos_preditores.csv"
@@ -676,7 +676,7 @@ def main():
     df_cert = checar_invariancia_radiometrica(fator_k=1.5)
     df_validas, gdf_inconsist = processar_dataset()
     gerar_relatorios_e_matriz_top(df_validas, df_cert, gdf_inconsist)
-    logging.info("Processamento finalizado com sucesso! Arquivos disponíveis em 'features_output/'.")
+    logging.info(f"Processamento finalizado com sucesso! Arquivos disponíveis em {OUTPUT_DIR}.")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,11 @@
+Ordem_Prioridade,Preditor,Pearson_r,Abs_r,Eixo_Biofisico
+1,rgri_rcvq,0.6486,0.6486,Heterogeneidade e Dispersão da Razão Red/Green (Pigmentação / Senescência)
+2,dem_roughness_std,0.5379,0.5379,Micro-Relevo e Arquitetura Tridimensional Vertical do Dossel (DEM 12 cm)
+3,exg_p10,-0.5232,0.5232,Excesso de Verde / Palhada Seca e Colmos Não-Verdes (RGB)
+4,ari2_p10,0.4895,0.4895,Concentração de Antocianina Invariante (Folhas e Inflorescências Arroxeadas)
+5,ndre_std,0.4103,0.4103,Granulação Estrutural e Rugosidade de Borda do Vermelho (Red-Edge)
+6,frac_ndvi_025_055,-0.3966,0.3966,Cobertura Fracionária de Biomassa Densa (Fechamento do Dossel)
+7,rgri_skew,-0.389,0.389,Heterogeneidade e Dispersão da Razão Red/Green (Pigmentação / Senescência)
+8,ndvi_mean,0.3868,0.3868,Biomassa Fotossintética Geral
+9,ndre_skew,0.3553,0.3553,Granulação Estrutural e Rugosidade de Borda do Vermelho (Red-Edge)
+10,ngrdi_median,-0.3096,0.3096,Cromaticidade Visual e Contraste Verde-Vermelho

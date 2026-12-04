@@ -78,11 +78,11 @@ N_BLOCOS_ESPACIAIS = 5          # Número de blocos geográficos para o SpatialB
 LIMIAR_INVASAO_BINARIA = 0.50   # >= 50% de cobertura define célula/parcela invadida
 N_BOOTSTRAP = 5000              # Número de reamostragens para IC de 95%
 TOLERANCIA_SOMA_PARCELA = 0.015 # Filtro de integridade das parcelas (soma = 1.0 +- 0.015)
-CRS_METRICO = "EPSG:31983"      # SIRGAS 2000 / UTM Zone 23S
+CRS_METRICO = "EPSG:31983"     
 
 # Caminhos
 BASE_DIR = Path(".")
-DATASET_PATH = BASE_DIR / "features_output" / "dataset_modelagem_curado.csv"
+DATASET_PATH = BASE_DIR / "extracao_features_output" / "dataset_modelagem_curado.csv"
 SHP_PATH = BASE_DIR / "shp" / "P1-50.shp"
 OUTPUT_DIR = BASE_DIR / "modelo_campeao_output"
 
@@ -198,7 +198,6 @@ def carregar_dados_validos():
     cands = [
         DATASET_PATH,
         BASE_DIR / "dataset_modelagem_curado.csv",
-        BASE_DIR / "features_output" / "dataset_modelagem_curado_v2.csv"
     ]
     caminho_encontrado = next((p for p in cands if p.exists()), None)
     if caminho_encontrado is None:

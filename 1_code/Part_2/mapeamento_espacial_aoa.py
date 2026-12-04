@@ -82,7 +82,7 @@ TOLERANCIA_SOMA = 0.015         # Filtro de integridade das parcelas
 CRS_METRICO = "EPSG:31983"
 
 BASE_DIR = Path(".")
-DATASET_PATH = BASE_DIR / "features_output" / "dataset_modelagem_curado.csv"
+DATASET_PATH = BASE_DIR / "extracao_features_output" / "dataset_modelagem_curado.csv"
 SHP_PATH = BASE_DIR / "shp" / "P1-50.shp"
 ORTHO_DIR = BASE_DIR / "prc" / "orthomosaic"
 DEM_DIR = BASE_DIR / "prc" / "dem"

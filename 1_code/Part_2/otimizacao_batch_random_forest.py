@@ -227,7 +227,7 @@ def resolver_preditores_inteligente(lista_nomes, df_valid):
 # =============================================================================
 def localizar_dataset_flexivel():
     candidatos = [
-        Path("features_output/dataset_modelagem_curado.csv"),
+        Path("extracao_features_output/dataset_modelagem_curado.csv"),
         Path("dataset_modelagem_curado.csv"),
     ]
     for p in candidatos:

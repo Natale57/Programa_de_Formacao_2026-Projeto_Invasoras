@@ -1,0 +1,13 @@
+[2026-12-04 12:09:16,275][INFO] Ambiente de saída inicializado em: /home/guilherme-couto/gramineas-invasoras/diagnostico_dados_drone_output
+[2026-12-04 12:09:16,275][INFO] Iniciando auditoria de Rasters (Ortomosaicos e DEMs)...
+[2026-12-04 12:09:16,276][INFO] Ortomosaicos encontrados: 6
+[2026-12-04 12:09:16,277][INFO] DEMs encontrados: 6
+[2026-12-04 12:09:18,596][INFO] Metadados dos rasters salvos com sucesso em: diagnostico_dados_drone_output/metadados_rasters.csv
+[2026-12-04 12:09:18,597][INFO] Iniciando auditoria do Shapefile de parcelas: shp/P1-50.shp
+[2026-12-04 12:09:18,643][INFO] Número de feições carregadas: 50
+[2026-12-04 12:09:18,712][INFO] Auditoria de parcelas salva em: diagnostico_dados_drone_output/auditoria_parcelas.csv
+[2026-12-04 12:09:18,719][INFO] Gerando figuras de diagnóstico em diagnostico_dados_drone_output/figuras...
+[2026-12-04 12:09:24,299][INFO] Todas as figuras foram geradas com sucesso.
+[2026-12-04 12:09:24,299][INFO] Compilando relatório executivo em Markdown...
+[2026-12-04 12:09:24,349][INFO] Relatório salvo com sucesso em: diagnostico_dados_drone_output/relatorio_diagnostico.md
+[2026-12-04 12:09:24,349][INFO] Auditoria concluída com sucesso! Verifique a pasta 'diagnostico_output/'.

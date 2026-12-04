@@ -1,0 +1,61 @@
+[2026-12-04 14:51:50,699][INFO] Ambiente de visualizações inicializado em: /home/guilherme-couto/gramineas-invasoras/parcelas_output/analise_preditores
+[2026-12-04 14:51:50,707][INFO] Dataset carregado: 47 parcelas íntegras aprovadas.
+[2026-12-04 14:51:50,825][INFO] Identificando as variações matemáticas campeãs de cada preditor...
+[2026-12-04 14:51:50,838][INFO]   -> NDVI: Variação campeã = 'frac_ndvi_ge_055' (r = +0.5511)
+[2026-12-04 14:51:50,840][INFO]   -> GNDVI: Variação campeã = 'gndvi_p90' (r = +0.5207)
+[2026-12-04 14:51:50,841][INFO]   -> NDRE: Variação campeã = 'ndre_std' (r = +0.4103)
+[2026-12-04 14:51:50,843][INFO]   -> RGRI: Variação campeã = 'rgri_rcvq' (r = +0.6486)
+[2026-12-04 14:51:50,845][INFO]   -> NGRDI: Variação campeã = 'ngrdi_iqr' (r = +0.6395)
+[2026-12-04 14:51:50,849][INFO]   -> ARI2: Variação campeã = 'ari2_p90' (r = +0.5535)
+[2026-12-04 14:51:50,851][INFO]   -> EXG: Variação campeã = 'exg_p10' (r = -0.5232)
+[2026-12-04 14:51:50,853][INFO]   -> DEM_ROUGHNESS: Variação campeã = 'dem_roughness_std' (r = +0.5379)
+[2026-12-04 14:51:52,992][INFO] Figura 1 salva com sucesso em: top_correlacoes.png
+[2026-12-04 14:51:52,994][INFO] Gerando painéis individuais para as seguintes parcelas: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 43, 44, 45, 46, 48, 49]
+[2026-12-04 14:51:57,047][INFO] Painel da Parcela P1 salvo com sucesso: parcela_P1_voo_1_distribuicao_preditores.png
+[2026-12-04 14:52:53,549][INFO] Painel da Parcela P2 salvo com sucesso: parcela_P2_voo_1_distribuicao_preditores.png
+[2026-12-04 14:52:59,633][INFO] Painel da Parcela P3 salvo com sucesso: parcela_P3_voo_1_distribuicao_preditores.png
+[2026-12-04 14:53:02,789][INFO] Painel da Parcela P4 salvo com sucesso: parcela_P4_voo_1_distribuicao_preditores.png
+[2026-12-04 14:53:06,235][INFO] Painel da Parcela P5 salvo com sucesso: parcela_P5_voo_1_distribuicao_preditores.png
+[2026-12-04 14:53:08,837][INFO] Painel da Parcela P6 salvo com sucesso: parcela_P6_voo_1_distribuicao_preditores.png
+[2026-12-04 14:53:11,842][INFO] Painel da Parcela P7 salvo com sucesso: parcela_P7_voo_1_distribuicao_preditores.png
+[2026-12-04 14:53:38,010][INFO] Painel da Parcela P8 salvo com sucesso: parcela_P8_voo_1_distribuicao_preditores.png
+[2026-12-04 14:53:41,443][INFO] Painel da Parcela P9 salvo com sucesso: parcela_P9_voo_1_distribuicao_preditores.png
+[2026-12-04 14:54:06,137][INFO] Painel da Parcela P10 salvo com sucesso: parcela_P10_voo_2_distribuicao_preditores.png
+[2026-12-04 14:54:11,331][INFO] Painel da Parcela P11 salvo com sucesso: parcela_P11_voo_2_distribuicao_preditores.png
+[2026-12-04 14:54:16,570][INFO] Painel da Parcela P12 salvo com sucesso: parcela_P12_voo_2_distribuicao_preditores.png
+[2026-12-04 14:54:28,654][INFO] Painel da Parcela P13 salvo com sucesso: parcela_P13_voo_2_distribuicao_preditores.png
+[2026-12-04 14:54:32,855][INFO] Painel da Parcela P14 salvo com sucesso: parcela_P14_voo_2_distribuicao_preditores.png
+[2026-12-04 14:54:37,559][INFO] Painel da Parcela P15 salvo com sucesso: parcela_P15_voo_2_distribuicao_preditores.png
+[2026-12-04 14:54:42,563][INFO] Painel da Parcela P16 salvo com sucesso: parcela_P16_voo_2_distribuicao_preditores.png
+[2026-12-04 14:55:34,933][INFO] Painel da Parcela P17 salvo com sucesso: parcela_P17_voo_2_distribuicao_preditores.png
+[2026-12-04 14:55:37,998][INFO] Painel da Parcela P18 salvo com sucesso: parcela_P18_voo_2_distribuicao_preditores.png
+[2026-12-04 14:55:40,110][INFO] Painel da Parcela P19 salvo com sucesso: parcela_P19_voo_2_distribuicao_preditores.png
+[2026-12-04 14:55:43,457][INFO] Painel da Parcela P20 salvo com sucesso: parcela_P20_voo_3_distribuicao_preditores.png
+[2026-12-04 14:55:48,504][INFO] Painel da Parcela P21 salvo com sucesso: parcela_P21_voo_3_distribuicao_preditores.png
+[2026-12-04 14:55:58,920][INFO] Painel da Parcela P22 salvo com sucesso: parcela_P22_voo_3_distribuicao_preditores.png
+[2026-12-04 14:56:01,369][INFO] Painel da Parcela P23 salvo com sucesso: parcela_P23_voo_3_distribuicao_preditores.png
+[2026-12-04 14:56:04,272][INFO] Painel da Parcela P24 salvo com sucesso: parcela_P24_voo_3_distribuicao_preditores.png
+[2026-12-04 14:56:07,864][INFO] Painel da Parcela P25 salvo com sucesso: parcela_P25_voo_3_distribuicao_preditores.png
+[2026-12-04 14:56:10,415][INFO] Painel da Parcela P26 salvo com sucesso: parcela_P26_voo_3_distribuicao_preditores.png
+[2026-12-04 14:56:12,868][INFO] Painel da Parcela P27 salvo com sucesso: parcela_P27_voo_3_distribuicao_preditores.png
+[2026-12-04 14:56:35,771][INFO] Painel da Parcela P28 salvo com sucesso: parcela_P28_voo_3_distribuicao_preditores.png
+[2026-12-04 14:56:38,425][INFO] Painel da Parcela P29 salvo com sucesso: parcela_P29_voo_3_distribuicao_preditores.png
+[2026-12-04 14:56:40,497][INFO] Painel da Parcela P30 salvo com sucesso: parcela_P30_voo_3_distribuicao_preditores.png
+[2026-12-04 14:56:42,537][INFO] Painel da Parcela P31 salvo com sucesso: parcela_P31_voo_3_distribuicao_preditores.png
+[2026-12-04 14:56:44,681][INFO] Painel da Parcela P32 salvo com sucesso: parcela_P32_voo_3_distribuicao_preditores.png
+[2026-12-04 14:56:46,731][INFO] Painel da Parcela P33 salvo com sucesso: parcela_P33_voo_3_distribuicao_preditores.png
+[2026-12-04 14:56:48,769][INFO] Painel da Parcela P34 salvo com sucesso: parcela_P34_voo_3_distribuicao_preditores.png
+[2026-12-04 14:56:55,690][INFO] Painel da Parcela P35 salvo com sucesso: parcela_P35_voo_4_distribuicao_preditores.png
+[2026-12-04 14:56:57,781][INFO] Painel da Parcela P36 salvo com sucesso: parcela_P36_voo_4_distribuicao_preditores.png
+[2026-12-04 14:57:01,247][INFO] Painel da Parcela P37 salvo com sucesso: parcela_P37_voo_5_distribuicao_preditores.png
+[2026-12-04 14:57:03,655][INFO] Painel da Parcela P38 salvo com sucesso: parcela_P38_voo_5_distribuicao_preditores.png
+[2026-12-04 14:57:05,644][INFO] Painel da Parcela P39 salvo com sucesso: parcela_P39_voo_5_distribuicao_preditores.png
+[2026-12-04 14:57:08,926][INFO] Painel da Parcela P40 salvo com sucesso: parcela_P40_voo_5_distribuicao_preditores.png
+[2026-12-04 14:57:11,839][INFO] Painel da Parcela P41 salvo com sucesso: parcela_P41_voo_5_distribuicao_preditores.png
+[2026-12-04 14:57:14,047][INFO] Painel da Parcela P43 salvo com sucesso: parcela_P43_voo_6_distribuicao_preditores.png
+[2026-12-04 14:57:16,593][INFO] Painel da Parcela P44 salvo com sucesso: parcela_P44_voo_6_distribuicao_preditores.png
+[2026-12-04 14:59:37,205][INFO] Painel da Parcela P45 salvo com sucesso: parcela_P45_voo_6_distribuicao_preditores.png
+[2026-12-04 14:59:44,609][INFO] Painel da Parcela P46 salvo com sucesso: parcela_P46_voo_6_distribuicao_preditores.png
+[2026-12-04 14:59:53,961][INFO] Painel da Parcela P48 salvo com sucesso: parcela_P48_voo_6_distribuicao_preditores.png
+[2026-12-04 14:59:57,572][INFO] Painel da Parcela P49 salvo com sucesso: parcela_P49_voo_6_distribuicao_preditores.png
+[2026-12-04 14:59:57,590][INFO] Processamento finalizado! Verifique os produtos em: '/home/guilherme-couto/gramineas-invasoras/parcelas_output/analise_preditores'.

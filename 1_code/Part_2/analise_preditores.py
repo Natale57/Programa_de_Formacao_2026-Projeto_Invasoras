@@ -40,13 +40,13 @@ plt.rcParams.update({
 # 1. DIRETÓRIOS E CONFIGURAÇÕES
 # =============================================================================
 BASE_DIR = Path(".")
-DATASET_PATH = BASE_DIR / "features_output" / "dataset_modelagem_curado.csv"
+DATASET_PATH = BASE_DIR / "extracao_features_output" / "dataset_modelagem_curado.csv"
 SHP_PATH = BASE_DIR / "shp" / "P1-50.shp"
 ORTHO_DIR = BASE_DIR / "prc" / "orthomosaic"
 DEM_DIR = BASE_DIR / "prc" / "dem"
 
-OUTPUT_DIR = BASE_DIR / "debug_visual_output"
-PARCELAS_DIR = OUTPUT_DIR / "parcelas"
+OUTPUT_DIR = BASE_DIR / "parcelas_output" / "analise_preditores"
+PARCELAS_DIR = OUTPUT_DIR / "distribuicao_preditores"
 
 CRS_METRICO = "EPSG:31983"
 TOLERANCIA_SOMA = 0.015
@@ -360,7 +360,7 @@ def gerar_figura_scatter_plots(df_valid):
     fig.suptitle(f"Dispersão dos Preditores de Maior Correlação com p_gord (N = {len(df_valid)})",weight="bold", fontsize=13, y=1.02)
     plt.tight_layout()
     
-    out_path = OUTPUT_DIR / "scatter_plots_top_correlacoes.png"
+    out_path = OUTPUT_DIR / "top_correlacoes.png"
     fig.savefig(out_path, bbox_inches="tight", facecolor="white")
     plt.close(fig)
     logging.info("Figura 1 salva com sucesso em: %s", out_path.name)
@@ -497,7 +497,7 @@ def gerar_painel_visual_parcela(id_parcela, num_voo, gdf_parc):
         weight="bold", fontsize=12.5, y=0.99
     )
     
-    out_file = PARCELAS_DIR / f"painel_parcela_P{id_parcela}_{info_p['voo_nome'].lower().replace(' ', '_')}.png"
+    out_file = PARCELAS_DIR / f"parcela_P{id_parcela}_{info_p['voo_nome'].lower().replace(' ', '_')}_distribuicao_preditores.png"
     fig.savefig(out_file, bbox_inches="tight", facecolor="white")
     plt.close(fig)
     logging.info("Painel da Parcela P%d salvo com sucesso: %s", id_parcela, out_file.name)

@@ -94,7 +94,7 @@ SEED_CLUSTERING = 42
 
 # Caminhos
 BASE_DIR = Path(".")
-DATASET_PATH = BASE_DIR / "features_output" / "dataset_modelagem_curado.csv"
+DATASET_PATH = BASE_DIR / "extracao_features_output" / "dataset_modelagem_curado.csv"
 SHP_PATH = BASE_DIR / "shp" / "P1-50.shp"
 OUTPUT_DIR = BASE_DIR / "estudo_spatial_folds_output"
 
@@ -206,7 +206,7 @@ def carregar_dados_validos():
     cands = [
         DATASET_PATH,
         BASE_DIR / "dataset_modelagem_curado.csv",
-        BASE_DIR / "features_output" / "dataset_modelagem_curado_v2.csv"
+        BASE_DIR / "extracao_features_output" / "dataset_modelagem_curado_v2.csv"
     ]
     caminho = next((p for p in cands if p.exists()), None)
     if caminho is None:

@@ -44,7 +44,7 @@ BASE_DIR = Path(".")
 ORTHO_DIR = BASE_DIR / "prc" / "orthomosaic"
 DEM_DIR = BASE_DIR / "prc" / "dem"
 SHP_PATH = BASE_DIR / "shp" / "P1-50.shp"
-OUTPUT_DIR = BASE_DIR / "diagnostico_output"
+OUTPUT_DIR = BASE_DIR / "diagnostico_dados_drone_output"
 FIGURES_DIR = OUTPUT_DIR / "figuras"
 
 # Nomes mapeados para sensores de 7 bandas (DJI M3M: 3 RGB + 4 Multiespectral)
